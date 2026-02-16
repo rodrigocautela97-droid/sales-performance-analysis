@@ -1,0 +1,52 @@
+product_id,product_name,category,supplier
+P001, Product P001 ,Health,Supplier B
+P002,Product P002,Household,Supplier A
+P003, Product P003 ,Beverages,Supplier B
+P004,Product P004,Household,Supplier B
+P005,Product P005,Personal Care,Supplier B
+P006,Product P006,Beverages,Supplier B
+P007,Product P007,Snacks,Supplier B
+P008,Product P008,Beverages,Supplier D
+P009,product p009,Household,Supplier C
+P010,Product P010,Household,Supplier A
+P011,Product P011,Household,Supplier C
+P012,Product P012,Health,Supplier B
+P013, Product P013 ,Snacks,Supplier C
+P014,Product P014,Beverages,Supplier D
+P015,Product P015,Health,Supplier B
+P016,Product P016,Health,Supplier A
+P017,Product P017,Snacks,Supplier B
+P018,Product P018,Household,Supplier B
+P019,Product P019,Beverages,Supplier B
+P020,Product P020,Personal Care,Supplier C
+P021,product p021,Household,Supplier C
+P022,Product P022,Personal Care,Supplier B
+P023,Product P023,Household,Supplier C
+P024,Product P024,Household,Supplier D
+P025,Product P025,Snacks,Supplier D
+P026, product p026 ,Beverages,Supplier B
+P027,Product P027,Personal Care,Supplier A
+P028,Product P028,Personal Care,Supplier C
+P029,Product P029,Beverages,Supplier A
+P030,Product P030,Health,Supplier C
+P031,Product P031,Personal Care,Supplier A
+P032,Product P032,Health,Supplier B
+P033,Product P033,Health,Supplier B
+P034,Product P034,Household,Supplier A
+P035,Product P035,Beverages,Supplier C
+P036,Product P036,Health,Supplier B
+P037,product p037,Beverages,Supplier A
+P038,Product P038,Household,Supplier B
+P039,Product P039,Household,Supplier B
+P040,Product P040,Personal Care,Supplier B
+P041,Product P041,Snacks,Supplier C
+P042,Product P042,Health,Supplier D
+P043,Product P043,Snacks,Supplier B
+P044, product p044 ,Household,Supplier B
+P045, Product P045 ,Beverages,Supplier B
+P046, product p046 ,Health,Supplier A
+P047,Product P047,Personal Care,Supplier B
+P048,Product P048,Household,Supplier D
+P049,Product P049,Personal Care,Supplier B
+P050,product p050,Health,Supplier D
+P006,Product P006,Beverages,Supplier B
